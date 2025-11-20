@@ -31,63 +31,7 @@ public class ArraysBidimensionales {
     }
     
     /**
-     * KATA 2: Array Array Array  
-     * https://www.codewars.com/kata/57eb936de1051801d500008a
-     * 
-     * Se recibe un array inicial de 2 valores (x). Se usa para calcular una puntuación:
-     * - Si ambos valores son números, la puntuación es la suma de ambos
-     * - Si solo uno es número, la puntuación es ese número
-     * - Si ninguno es número, la puntuación es 1
-     * 
-     * Luego se crea un array bidimensional donde cada sub-array tiene longitud igual
-     * a la puntuación y está lleno con la puntuación.
-     */
-    public static int[][] arrayArrayArray(Object[] x) {
-        // CONCEPTO CLAVE: Trabajamos con Object[] porque puede contener diferentes tipos
-        int score = calculateScore(x);
-        
-        // Creamos un array bidimensional con 'score' filas
-        int[][] result = new int[score][];
-        
-        // PUNTO DIDÁCTICO: Cada fila del array bidimensional puede tener diferente longitud
-        // En este caso, todas tienen la misma longitud (score)
-        for (int i = 0; i < score; i++) {
-            // Cada sub-array tiene longitud 'score' y se llena con el valor 'score'
-            result[i] = new int[score];
-            
-            // Llenamos cada posición de la fila con el valor score
-            for (int j = 0; j < score; j++) {
-                result[i][j] = score;
-            }
-        }
-        
-        return result;
-    }
-    
-    /**
-     * Método auxiliar para calcular la puntuación según las reglas del kata
-     */
-    private static int calculateScore(Object[] x) {
-        boolean firstIsNumber = x[0] instanceof Number;
-        boolean secondIsNumber = x[1] instanceof Number;
-        
-        if (firstIsNumber && secondIsNumber) {
-            // Ambos son números: sumamos
-            return ((Number) x[0]).intValue() + ((Number) x[1]).intValue();
-        } else if (firstIsNumber) {
-            // Solo el primero es número
-            return ((Number) x[0]).intValue();
-        } else if (secondIsNumber) {
-            // Solo el segundo es número
-            return ((Number) x[1]).intValue();
-        } else {
-            // Ninguno es número
-            return 1;
-        }
-    }
-    
-    /**
-     * KATA 3: Two-Dimensional Array Operation
+     * KATA 2: Two-Dimensional Array Operation
      * https://www.codewars.com/kata/60bcef3c4a3ef30015bc05dd
      * 
      * Calcular el producto de todas las sumas de las filas.
@@ -101,12 +45,12 @@ public class ArraysBidimensionales {
         // CONCEPTO CLAVE: Inicializamos el producto en 1 (elemento neutro de la multiplicación)
         int product = 1;
         
-        // PUNTO DIDÁCTICO: Recorremos cada fila del array bidimensional
+        // Recorremos cada fila del array bidimensional
         // array.length nos da el número de filas
         for (int i = 0; i < array.length; i++) {
             int rowSum = 0;
             
-            // CONCEPTO IMPORTANTE: array[i].length nos da el número de columnas de la fila i
+            // IMPORTANTE: array[i].length nos da el número de columnas de la fila i
             // Esto es crucial porque las filas pueden tener diferentes longitudes
             for (int j = 0; j < array[i].length; j++) {
                 rowSum += array[i][j];
