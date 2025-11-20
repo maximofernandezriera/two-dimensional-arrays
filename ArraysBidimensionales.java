@@ -13,7 +13,7 @@ public class ArraysBidimensionales {
         // CONCEPTO CLAVE: En un array bidimensional, array.length nos da el número de filas
         int size = array.length;
         
-        // Recorremos solo la diagonal principal donde fila == columna (i == j)
+        // Recorremos solo la diagonal principal donde fila == columna (en este caso i == i pero si no quisieramos la diagonal tendríamos una j)
         for (int i = 0; i < size; i++) {
             // PUNTO DIDÁCTICO: En la diagonal principal, el índice de fila es igual al de columna
             // Por ejemplo: posiciones [0][0], [1][1], [2][2], etc.
