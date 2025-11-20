@@ -4,7 +4,7 @@ public class ArraysBidimensionales {
      * KATA 1: Change two-dimensional array
      * https://www.codewars.com/kata/581214d54624a8232100005f
      * 
-     * Función que recibe un array bidimensional cuadrado de enteros aleatorios.
+     * Función que recibe un array bidimensional de enteros aleatorios.
      * En la diagonal principal:
      * - Todos los enteros negativos deben cambiarse a 0
      * - Los demás deben cambiarse a 1 (Nota: 0 se considera positivo)
